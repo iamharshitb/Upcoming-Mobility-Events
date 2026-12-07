@@ -2,6 +2,11 @@
 
 Changes the automatic check made to events.json, newest first. Everything listed here is marked tentative on the site until you confirm it.
 
+## 07 Dec 2026
+
+**Dates updated**
+- **Transport Logistic India 2027 (2nd Edition)**: date changed from 25-26 Feb 2027 to 2-4 Jun 2027 — [source](https://transportlogistic-india.com)
+
 ## 02 Nov 2026
 
 **Dates updated**
