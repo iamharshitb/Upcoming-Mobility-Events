@@ -2,6 +2,11 @@
 
 Changes the automatic check made to events.json, newest first. Everything listed here is marked tentative on the site until you confirm it.
 
+## 21 Dec 2026
+
+**Dates updated**
+- **EV India Expo 2027 (7th Edition)**: date changed from 16-18 Sep 2027 to 10-12 Aug 2027 — [source](https://evindiaexpo.in/)
+
 ## 07 Dec 2026
 
 **Dates updated**
